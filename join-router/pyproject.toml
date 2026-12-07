@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "join-router"
+version = "0.1.0"
+description = "Online join-order probing and cost-sensitive solver routing"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "scikit-learn",
+]
+
+[tool.setuptools.packages.find]
+include = ["join_router*"]
